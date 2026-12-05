@@ -1,4 +1,3 @@
-```html
 <h1 align="center" style="font-size: 65px;">Youssef Amin</h1>
 <h3 align="center">Machine Learning Student & Developer</h3>
 
@@ -94,4 +93,4 @@
   </a>
 
 </p>
-```
+
