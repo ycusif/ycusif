@@ -3,7 +3,7 @@
 <h3 align="center">Machine Learning Student & Developer</h3>
 
 <p align="center">
-  <img src="YOUR_EXISTING_GIF_URL" alt="Coding GIF" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXowcTRtaGdqdnA0NXh0Z2QxdWVtbWlmNTJjNWFuNjQ2bmZ6MWVpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" alt="Coding GIF" />
 </p>
 
 <h3 align="left">Connect with me:</h3>
