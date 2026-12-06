@@ -53,7 +53,7 @@
   </a>
 </p>
 
-<h3 align="left">Open Source Contributions</h3>
+<h3 align="left">Collaborative Projects</h3>
 
 <h4>
   <a href="https://github.com/NairaAhmedAI/Skin-Cancer-Classifier">
